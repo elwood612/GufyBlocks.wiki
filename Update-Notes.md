@@ -1,4 +1,4 @@
-This is the wiki for the GufyBlocks mod. This is mainly intended for the mod author as a way of organizing information. The actual mod is very simple to understand, it simply adds more blocks to the game.
+Hello future Elwood! Confused about updating the mod / the modpack / the server? You've come to the right place!
 
 # UPDATE MOD #
 - Consult porting guide: https://docs.neoforged.net/docs/legacy/porting/
