@@ -17,7 +17,7 @@ This is the wiki for the GufyBlocks mod. This is mainly intended for the mod aut
 
 # UPDATE SERVER # 
 - Create world backup
-- Download correct NeoForge installer and install server to _MODS_\NeoForgeServer
+- Download correct NeoForge installer and install server to "_MODS_\NeoForgeServer"
 - **Be sure to select "Server starter jar" option**
 - Delete "Libraries" folder AND custom jar on server
 - Upload new "Libraries" folder AND server.jar to server
