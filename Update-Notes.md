@@ -1,13 +1,12 @@
 This is the wiki for the GufyBlocks mod. This is mainly intended for the mod author as a way of organizing information. The actual mod is very simple to understand, it simply adds more blocks to the game.
 
 
-	# TO UPDATE INTELLIJ PROJECT (NEW MC OR FORGE VERSION): #
+	# TO UPDATE INTELLIJ PROJECT (NEW MC OR NEOFORGE VERSION): #
 - !!BACKUP!!BACKUP!!BACKUP!!BACKUP!!
 - Change necessary variables in gradle.properties 
 - Refresh Gradle project
-- Run 'genIntellijRuns' in Gradle tasks on right side if needed
-- Any problems? 
-- Try closing IntelliJ, deleting Ray/.gradle and project/.gradle, refresh project
+- If needed, run 'genIntellijRuns' in Gradle tasks on right side
+- Any problems? Try closing IntelliJ, deleting Ray/.gradle and project/.gradle, refresh project
 
 	# TO BUILD NEW MOD VERSION: #
 - Update project (see above)
