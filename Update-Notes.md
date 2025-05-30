@@ -13,7 +13,7 @@ Hello future Elwood! Confused about updating the mod / the modpack / the server?
 - Update & zip all resource packs
 - In Prism, select export for Curseforge
 - Rename modpack correctly
-- Include 'config' (only Lighty + Xaero?) + 'mods' + 'resouce packs' + 'shader packs' + 'icon.png'
+- Include 'config' + 'mods' + 'resouce packs' + 'shader packs' + 'icon.png'
 
 # UPDATE SERVER # 
 - Create world backup
