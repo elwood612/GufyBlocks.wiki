@@ -5,8 +5,10 @@ Hello future Elwood! Confused about updating the mod / the modpack / the server?
 - Change necessary variables in gradle.properties 
 - Refresh Gradle project
 - If needed, run 'genIntellijRuns' in Gradle tasks on right side
+- If needed, remember to update ModDevGradle on the NeoForge page
 - Any problems? Try closing IntelliJ, deleting Ray/.gradle and project/.gradle, refresh project
 - When uploading to Github & Curseforge, remember changelog
+- Remember to delete any errant mods in the run/mods folder!
 
 # UPDATE MODPACK # 
 - Use Prism to update all mods in modlist
