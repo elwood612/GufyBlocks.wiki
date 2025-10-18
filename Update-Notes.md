@@ -16,11 +16,11 @@ Hello future Elwood! Confused about updating the mod / the modpack / the server?
 - In Prism, select export for Curseforge
 - Rename modpack correctly
 - Make sure to include:
-* > 'config' 
-* > 'mods' 
-* > 'resouce packs' 
-* > 'shader packs' 
-* > 'icon.png'
+  - 'config' 
+  - 'mods' 
+  - 'resouce packs' 
+  - 'shader packs' 
+  - 'icon.png'
 
 # UPDATE SERVER # 
 - Create world backup
