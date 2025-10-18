@@ -25,7 +25,7 @@ Hello future Elwood! Confused about updating the mod / the modpack / the server?
 # UPDATE SERVER # 
 - Create world backup
 - Download correct NeoForge installer and install server to "\_MODS\_\NeoForgeServer"
-- **Be sure to select "Server starter jar" option**
+  - **Be sure to select "Server starter jar" option**
 - Delete "Libraries" folder on server, USING THE SERVER PANEL (not FileZilla)
 - Upload the **entire contents** of the NeoForgeServer folder to the server
 - Rename "server.jar" to "customjava21.jar"
