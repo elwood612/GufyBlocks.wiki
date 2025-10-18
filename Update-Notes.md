@@ -29,5 +29,4 @@ Hello future Elwood! Confused about updating the mod / the modpack / the server?
 - Delete "Libraries" folder on server, USING THE SERVER PANEL (not FileZilla)
 - Upload the **entire contents** of the NeoForgeServer folder to the server
 - Rename "server.jar" to "customjava21.jar"
-- Download all updated datapacks from Vanilla Tweaks
-- Upload them directly to save folder, deleting old ones
+- Upload all updated datapacks directly to save folder, deleting old ones
