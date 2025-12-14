@@ -1,7 +1,7 @@
 Hello future Elwood! Confused about updating the mod / the modpack / the server? You've come to the right place!
 
 # UPDATE MOD #
-- Consult porting guide: https://docs.neoforged.net/docs/legacy/porting/
+- Consult porting guide: https://github.com/neoforged/.github/tree/main/primers
 - Change necessary variables in gradle.properties 
 - Refresh Gradle project
 - If needed, run 'genIntellijRuns' in Gradle tasks on right side
