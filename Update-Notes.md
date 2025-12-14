@@ -30,3 +30,4 @@ Hello future Elwood! Confused about updating the mod / the modpack / the server?
 - Upload the **entire contents** of the NeoForgeServer folder to the server
 - Rename "server.jar" to "customjava21.jar"
 - Upload all updated datapacks directly to save folder, deleting old ones
+- Upload new mod file to /mods folder
