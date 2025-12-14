@@ -18,8 +18,8 @@ Hello future Elwood! Confused about updating the mod / the modpack / the server?
 - Make sure to include:
   - 'config' 
   - 'mods' 
-  - 'resouce packs' 
-  - 'shader packs' 
+  - 'resoucepacks' 
+  - 'shaderpacks' 
   - 'icon.png'
 
 # UPDATE SERVER # 
