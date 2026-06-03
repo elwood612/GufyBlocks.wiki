@@ -1,6 +1,6 @@
 Hello future Elwood! Confused about updating the mod / the modpack / the server? You've come to the right place!
 
-# UPDATE MOD #
+# UPDATE GUFY BLOCKS #
 - Consult porting guide: https://github.com/neoforged/.github/tree/main/primers
 - Change necessary variables in gradle.properties 
 - Refresh Gradle project
@@ -9,6 +9,14 @@ Hello future Elwood! Confused about updating the mod / the modpack / the server?
 - Any problems? Try closing IntelliJ, deleting Ray/.gradle and project/.gradle, refresh project
 - When uploading to Github & Curseforge, remember changelog
 - Remember to delete any errant mods in the run/mods folder!
+
+# UPDATE MEDIEVAL GLASS #
+- DO NOT USE GITHUB DESKTOP FOR THIS! Open Idea straight away.
+- From the terminal, run `git fetch upstream` to get any new branches.
+- Right click the branch for the new update under "upstream", select "New branch from upstream/XX.X"
+- Let project update Gradle
+- Merge latest working branch into the new one, select correct versions of files each time
+- Build for Neoforge and Fabric
 
 # UPDATE MODPACK # 
 - Use Prism to update all mods in modlist
