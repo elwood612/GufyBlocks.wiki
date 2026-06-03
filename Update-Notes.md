@@ -15,7 +15,7 @@ Hello future Elwood! Confused about updating the mod / the modpack / the server?
 - From the terminal, run `git fetch upstream` to get any new branches.
 - Right click the branch for the new update under "upstream", select "New branch from upstream/XX.X"
 - Let project update Gradle
-- Merge latest working branch into the new one, select correct versions of files each time
+- Cherry-pick the 2 commits into your new branch, "Squash" and "Merge": in the Git area (bottom left), right click the commit you want. Make sure "Merge" merges correctly.
 - Build for Neoforge and Fabric
 
 # UPDATE MODPACK # 
