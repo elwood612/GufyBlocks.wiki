@@ -15,7 +15,7 @@ Hello future Elwood! Confused about updating the mod / the modpack / the server?
 - From the terminal, run `git fetch upstream` to get any new branches.
 - Click the branch for the new update under "upstream", select "New branch from upstream/XX.X"
 - Let project update Gradle, and commit the changes. You don't want any pending changes for the next step.
-- Cherry-pick any new commits into your new branch ("Squash" and "Merge", mostly): in the Git area (bottom left), right click the commit you want. Make sure "Merge" merges correctly. For "Squash", you usually want to keep 'theirs' when the file is deleted, and 'yours' when the file is modified. 'gradle.properties' is a special case.
+- Cherry-pick any new commits into your new branch (the "Port to 26.2" and "Merge", as well as any fixes): in the Git area (bottom left), right click the commit you want. Make sure "Merge" merges correctly. For "Squash", you usually want to keep 'theirs' when the file is deleted, and 'yours' when the file is modified. 'gradle.properties' is a special case.
 - Build for Neoforge and Fabric
 
 # UPDATE MODPACK # 
