@@ -2,7 +2,8 @@ Hello future Elwood! Confused about updating the mod / the modpack / the server?
 
 # UPDATE GUFY BLOCKS #
 - Consult porting guide: https://github.com/neoforged/.github/tree/main/primers
-- Change necessary variables in gradle.properties 
+- Consult Neoforge Mod Generator (preview): https://neoforged.net/mod-generator/
+- Change necessary variables in gradle.properties (don't forget ModDevGradle version)
 - Refresh Gradle project
 - If needed, run 'genIntellijRuns' in Gradle tasks on right side
 - If needed, remember to update ModDevGradle on the NeoForge page
