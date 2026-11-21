@@ -27,7 +27,7 @@ Hello future Elwood! Confused about updating the mod / the modpack / the server?
 - Make sure to include:
   - 'config' 
   - 'mods' 
-  - 'resoucepacks' (remember to EXCLUDE "Ray's Music.zip")
+  - 'resoucepacks' (remember to EXCLUDE "Ray's Music.zip" and "Deprecated Visualizer.zip")
   - 'shaderpacks' 
   - 'icon.png'
 
