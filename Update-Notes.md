@@ -19,6 +19,12 @@ Hello future Elwood! Confused about updating the mod / the modpack / the server?
 - Cherry-pick any new commits into your new branch (should just be "Portable feature set"): in the Git area (bottom left), right click the commit you want. Double check any conflicting files (shouldn't be too many). 'gradle.properties' is a special case, and needs to be merged.
 - Build for Neoforge and Fabric
 
+# UPDATE MOUSE TWEAKS #
+- DO NOT USE GITHUB DESKTOP FOR THIS! Open Idea straight away.
+- Similar to Medieval Glass, except should be simpler
+- You need to cherry pick "Add Inverse Push Order" & "Create settings.gradle"
+- You need both to be able to build!
+
 # UPDATE MODPACK # 
 - Use Prism to update all mods in modlist
 - Update & zip all resource packs
