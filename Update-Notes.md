@@ -18,6 +18,7 @@ Hello future Elwood! Confused about updating the mod / the modpack / the server?
 - Let project update Gradle, and commit the changes. You don't want any pending changes for the next step.
 - Cherry-pick any new commits into your new branch (should just be "Portable feature set"): in the Git area (bottom left), right click the commit you want. Double check any conflicting files (shouldn't be too many). 'gradle.properties' is a special case, and needs to be merged.
 - Build for Neoforge and Fabric
+- If you add any more features, simply select the OLDEST commit from which you want to hide newer commits (probably "Portable Feature Set") and select "Interactively rebase from here". In the popup, select the newer commit ("New commit") and mark it "Fixup", then select rebase.
 
 # UPDATE MOUSE TWEAKS #
 - DO NOT USE GITHUB DESKTOP FOR THIS! Open Idea straight away.
